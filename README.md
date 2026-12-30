@@ -4,7 +4,7 @@ Soy maestro de Primaria y de Educación Física, y disfruto con el vibe coding e
 
 Código abierto, privacidad de los datos y pedagogía en cada material: eso es lo que busco en todo lo que publico.
 
-[EDUmind](https://edumind.es) · [ORCID](https://orcid.org/0009-0006-7323-6307)
+[luisvilela.es](https://luisvilela.es) · [EDUmind](https://edumind.es) · [ORCID](https://orcid.org/0009-0006-7323-6307)
 
 ## Apps
 
